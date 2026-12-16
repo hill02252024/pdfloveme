@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinese Characters Show as Boxes in a PDF Form? How to Fix It | PDFLoveMe</title>
+<meta name="description" content="Chinese text turns into boxes after filling or saving a PDF form? Learn why it happens, how to check whether the text is still there, and how to fill it with an embedded Chinese font.">
+<link rel="canonical" href="https://pdfloveme.com/blog/chinese-characters-pdf-form-boxes-fix.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pdfloveme.com/blog/chinese-characters-pdf-form-boxes-fix.html">
+<meta property="og:title" content="Chinese Characters Show as Boxes in a PDF Form? How to Fix It | PDFLoveMe">
+<meta property="og:description" content="Diagnose missing Chinese glyphs and refill the form with a font that supports Traditional and Simplified Chinese, without uploading the PDF.">
+<meta property="og:image" content="https://pdfloveme.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chinese Characters Show as Boxes in a PDF Form? How to Fix It">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/web/Inter-var-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/web/SpaceGrotesk-var-latin.woff2">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Chinese Characters Show as Boxes in a PDF Form? How to Fix It",
+  "description": "Why Chinese text becomes boxes after a PDF form is filled or saved, how to diagnose the font problem, and how to create a readable copy in a browser.",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "author": { "@type": "Person", "name": "Hill", "jobTitle": "IT Support Specialist" },
+  "publisher": { "@type": "Organization", "name": "PDFLoveMe", "url": "https://pdfloveme.com/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://pdfloveme.com/blog/chinese-characters-pdf-form-boxes-fix.html" },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://pdfloveme.com/assets/blog/chinese-pdf-form-fixed-output.svg",
+    "width": 952,
+    "height": 1348,
+    "caption": "A downloaded PDF form showing Chinese name and address values rendered as readable characters"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does Chinese text turn into boxes only after I save the PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The field can store the correct characters while its saved appearance uses a font without Chinese glyphs. The value and the visible appearance are separate, so the text may look correct while you edit and become boxes afterward." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a box mean my Chinese text was deleted?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. Click the field or copy and paste its value into a plain text editor. If the Chinese characters are still there, the immediate problem is usually the display font or saved appearance rather than the stored value." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can PDFLoveMe fix every existing Chinese font problem in a PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. It embeds a Chinese font for values you enter through the fill-form tool. It does not rebuild every font in the original document, replace boxes baked into a scan, or perform OCR." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add Chinese text to a scanned form with no fields?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Use Add text / signature, click the preview and place Chinese text over the page. This fills the scan visually; it does not recognize or make the original scanned wording searchable." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the PDF leave my browser?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The document is edited in the browser and is not uploaded. When Chinese is entered, the tool fetches a font file from the same website; that request does not contain the document or its field values." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pdfloveme.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pdfloveme.com/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "Chinese Characters Show as Boxes in a PDF Form? How to Fix It", "item": "https://pdfloveme.com/blog/chinese-characters-pdf-form-boxes-fix.html" }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">PDF<span class="heart">♥</span>Me</a>
+    <nav class="nav">
+      <a href="/index.html#tools">Tools</a>
+      <a href="/pages/how-it-works.html">How it works</a>
+      <a href="/index.html#faq">FAQ</a>
+      <a href="/blog/">Blog</a>
+      <a href="/pages/about.html">About</a>
+      <a href="/pages/contact.html">Contact</a>
+      <a class="btn coral sm" href="/index.html#tools">Open a tool</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main class="blog-page">
+  <div class="wrap">
+    <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Chinese characters show as boxes in a PDF form</div>
+    <article class="article">
+      <div class="post-meta"><a href="/blog/">Blog</a> · By Hill · IT support, 20 years · December 10, 2026 · ~10 min read</div>
+      <h1>Chinese Characters Show as Boxes in a PDF Form? How to Fix It</h1>
+
+      <p class="lede">You type 陳大文 into a form, everything looks fine, and then the saved PDF shows small rectangles instead. Or the characters appear only while the field is selected. In most cases, the Chinese text is not necessarily gone: the font used to draw the field cannot display it.</p>
+
+      <p><strong>Short answer.</strong> A PDF field has a stored value and a visible appearance. Those are not the same thing. If the appearance uses a Latin-only or incomplete font, Chinese becomes boxes, blanks or fallback symbols. The practical fix is to fill a fresh copy with a tool that embeds a Chinese font and redraws the field appearance. <a href="/pages/fill-form.html">PDFLoveMe's fill-form tool</a> does that in your browser for Traditional and Simplified Chinese.</p>
+
+      <h2>First, check whether the characters are still stored</h2>
+      <p>Before refilling anything, make a copy of the problem PDF and try these checks on the copy:</p>
+      <ol>
+        <li><strong>Click inside the affected field.</strong> If 陳大文 appears while you edit but turns into boxes when you leave, that strongly points to a saved-appearance font problem.</li>
+        <li><strong>Copy the field value into a plain text editor.</strong> If the pasted Chinese is correct, the value survived. The display layer is the immediate issue.</li>
+        <li><strong>Try another PDF reader.</strong> A viewer with different font fallback behavior may display the value differently. This is a useful diagnosis, but it is not a reliable fix for a file you need to send to someone else.</li>
+        <li><strong>Look at the original labels too.</strong> If every original label is also a box, or the entire page is a picture of boxes, the damage may already be part of the source document. Refilling your answers will not rebuild those original labels.</li>
+      </ol>
+      <p>Keep the original file. Work on a duplicate so a failed save never becomes your only copy.</p>
+
+      <h2>How to fill the form with an embedded Chinese font</h2>
+      <p>The following walkthrough uses the actual <a href="/pages/fill-form.html">Fill a PDF Form</a> tool and a demonstration form. It does not require an account, and the PDF is not uploaded.</p>
+
+      <h3>1. Open the PDF and check that fields were detected</h3>
+      <p>Open the fill-form page and drop in your PDF. For a genuine AcroForm, the tool reports the number of fillable fields and lists them beside the preview. Type into those listed fields rather than placing extra text over an existing field.</p>
+
+      <h3>2. Enter the Chinese values and wait for the font</h3>
+      <p>Enter the name, address and other values as you normally would. When the text needs characters outside Latin-1, the tool loads a Chinese font from the same website. Wait until the font status says it is ready before downloading.</p>
+      <p>The same-domain font request contains no document or field values. Closing the tab discards the editing session.</p>
+
+      <figure>
+        <img src="../assets/blog/chinese-pdf-form-tool-screenshot.svg" alt="PDFLoveMe fill-form tool with 陳大文, 香港九龍深水埗 and a phone number entered into three detected form fields" width="1072" height="1340" loading="lazy">
+        <figcaption>The real tool after entering Chinese into three detected fields. The status confirms that the Chinese font is ready.</figcaption>
+      </figure>
+
+      <h3>3. Download, close and reopen the result</h3>
+      <p>Select <strong>Fill &amp; download PDF</strong>. Do not judge only the preview on the editing screen: open the downloaded file in the reader your recipient is likely to use. Check the Chinese name and address, then click away from each field to make sure the saved appearance remains readable.</p>
+
+      <figure>
+        <img src="../assets/blog/chinese-pdf-form-fixed-output.svg" alt="Downloaded PDF form with readable Chinese values 陳大文 and 香港九龍深水埗 in the full name and address fields" width="952" height="1348" loading="lazy">
+        <figcaption>The downloaded demonstration PDF rendered after saving. The Chinese values are visible in the form fields, not replacement boxes.</figcaption>
+      </figure>
+
+      <p>In the December 10, 2026 check shown above, the downloaded field values remained 陳大文, 香港九龍深水埗 and 9123 4567. The rendered page also displayed those Chinese characters. That is the distinction that matters: correct text extraction alone would not prove that the glyphs were visible.</p>
+
+      <h2>If your form has no fillable fields</h2>
+      <p>A flat or scanned form may have lines and labels but no interactive fields. In that case, the tool switches to <strong>Add text / signature</strong> mode:</p>
+      <ol>
+        <li>Click the place on the preview where your answer belongs.</li>
+        <li>Type the Chinese text into <strong>Selected box text</strong>.</li>
+        <li>Drag the box into position and adjust its font size.</li>
+        <li>Download and reopen the result to check it.</li>
+      </ol>
+      <p>This adds new text over the page. It does not recognize the original scan. If your actual goal is to search, select or copy the printed wording already in that scan, you need OCR instead; see the <a href="/blog/scanned-pdfs-searchable-ocr-guide.html">scanned PDF and OCR guide</a>.</p>
+
+      <h2>Why the problem happens</h2>
+      <h3>The standard PDF fonts do not cover Chinese</h3>
+      <p>The familiar base PDF fonts were designed for Latin text. A form can accept a Unicode Chinese value without having a suitable font to draw that value. Software that simply tries to use Helvetica for 陳大文 cannot produce the three required Chinese glyphs.</p>
+
+      <h3>The field value and its appearance are separate</h3>
+      <p>A PDF reader may show your typed value using a temporary system font while the field is active. When it saves or redraws the appearance with a different font, the result can become boxes. This explains the confusing pattern where the answer looks correct one moment and broken the next.</p>
+
+      <h3>A Chinese font can still have missing characters</h3>
+      <p>Not every Chinese subset covers every name or place. Hong Kong text is a common example: a Big5-only subset can miss characters used in districts and addresses. PDFLoveMe uses a Noto Sans TC subset with Traditional and Simplified coverage, including Hong Kong characters. The demonstration above includes 深水埗 specifically so the saved output tests more than a simple name.</p>
+
+      <h2>What this fix does not repair</h2>
+      <ul>
+        <li><strong>Boxes already baked into an image:</strong> if the scan itself contains rectangles, adding a new font cannot turn them back into the original wording.</li>
+        <li><strong>Every pre-existing font in the document:</strong> the tool embeds a font for values you enter; it is not a general PDF font-repair utility.</li>
+        <li><strong>OCR:</strong> placing text on a scan is not recognition of the printed page. The original scanned words remain image pixels unless a separate OCR process adds a text layer.</li>
+        <li><strong>A damaged or unknown source character:</strong> if the original value was already lost, retyping it from a trusted source is safer than guessing from a rectangle.</li>
+      </ul>
+
+      <h2>Frequently asked</h2>
+      <h3>Why does Chinese text turn into boxes only after I save the PDF?</h3>
+      <p>The field can store the correct characters while its saved appearance uses a font without Chinese glyphs. The value and the visible appearance are separate, so the text may look correct while you edit and become boxes afterward.</p>
+
+      <h3>Does a box mean my Chinese text was deleted?</h3>
+      <p>Not necessarily. Click the field or copy and paste its value into a plain text editor. If the Chinese characters are still there, the immediate problem is usually the display font or saved appearance rather than the stored value.</p>
+
+      <h3>Can PDFLoveMe fix every existing Chinese font problem in a PDF?</h3>
+      <p>No. It embeds a Chinese font for values you enter through the fill-form tool. It does not rebuild every font in the original document, replace boxes baked into a scan, or perform OCR.</p>
+
+      <h3>Can I add Chinese text to a scanned form with no fields?</h3>
+      <p>Yes. Use <strong>Add text / signature</strong>, click the preview and place Chinese text over the page. This fills the scan visually; it does not recognize or make the original scanned wording searchable.</p>
+
+      <h3>Does the PDF leave my browser?</h3>
+      <p>No. The document is edited in the browser and is not uploaded. When Chinese is entered, the tool fetches a font file from the same website; that request does not contain the document or its field values.</p>
+
+      <p><strong>Related reading:</strong> If fields refuse to accept any input, read <a href="/blog/why-your-pdf-form-wont-work-and-how-to-fix-it.html">why your PDF form will not work</a>. If a scan cannot be searched or copied, read <a href="/blog/scanned-pdfs-searchable-ocr-guide.html">how OCR adds a searchable text layer</a>.</p>
+    </article>
+
+    <section class="related-tools">
+      <h3>Related tools</h3>
+      <div class="rt-grid">
+        <a href="../pages/fill-form.html"><span class="rt-ico">🖊️</span> Fill a PDF Form</a>
+        <a href="../pages/sign.html"><span class="rt-ico">✍️</span> Sign PDF</a>
+        <a href="../pages/unlock.html"><span class="rt-ico">🔓</span> Unlock PDF</a>
+      </div>
+    </section>
+    <nav class="post-nav">
+      <a class="btn ghost" href="/blog/">← All articles</a>
+      <a class="btn coral" href="/pages/fill-form.html">Open the fill-form tool</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><div class="footer-bottom"><span>© PDFLoveMe</span><a href="/">Back to home</a></div></div>
+</footer>
+<script defer src="../js/app.js"></script>
+</body>
+</html>

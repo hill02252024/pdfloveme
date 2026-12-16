@@ -5,7 +5,7 @@
   "publisher": "PDFLoveMe",
   "origin": "https://pdfloveme.com",
   "catalogueUrl": "https://pdfloveme.com/content-catalog.json",
-  "pageCount": 33,
+  "pageCount": 34,
   "note": "Canonical public pages from the published sitemap. Read each page for current details and sources.",
   "pages": [
     {
@@ -19,6 +19,13 @@
       "url": "https://pdfloveme.com/blog/",
       "title": "PDF Guides From Someone Who Fixes PDFs | PDFLoveMe",
       "description": "Practical guides on merging, compressing, signing and repairing PDFs, written from real support work. Every tool linked is free and never uploads a file.",
+      "language": "en",
+      "section": "blog"
+    },
+    {
+      "url": "https://pdfloveme.com/blog/chinese-characters-pdf-form-boxes-fix.html",
+      "title": "Chinese Characters Show as Boxes in a PDF Form? How to Fix It | PDFLoveMe",
+      "description": "Chinese text turns into boxes after filling or saving a PDF form? Learn why it happens, how to check whether the text is still there, and how to fill it with an embedded Chinese font.",
       "language": "en",
       "section": "blog"
     },
@@ -66,8 +73,8 @@
     },
     {
       "url": "https://pdfloveme.com/blog/scanned-pdfs-searchable-ocr-guide.html",
-      "title": "How to Make a Scanned PDF Searchable (OCR Guide) | PDFLoveMe",
-      "description": "Scanned PDFs look fine but behave like images. How OCR works, why search fails, and a free browser tool for typing on a scan without uploading it.",
+      "title": "Scanned PDF Not Searchable? How to Fix Search, Selection and Copying | PDFLoveMe",
+      "description": "A scanned PDF will not search, select or copy text without a text layer. Learn how OCR fixes that, how to diagnose your file, and when adding text to a scan is enough.",
       "language": "en",
       "section": "blog"
     },
